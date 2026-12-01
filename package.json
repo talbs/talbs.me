@@ -10,7 +10,7 @@
   "type": "module",
   "private": true,
   "dependencies": {
-    "@awesome.me/webawesome": "3.14.0",
+    "@awesome.me/webawesome": "3.15.0",
     "@fontsource/chivo": "^5.3.0",
     "@fontsource/chivo-mono": "^5.3.0",
     "tiny-tells": "0.5.0"
